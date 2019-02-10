@@ -1,1 +1,1 @@
-Welcome to the yatools wiki!
+[[Download]|Download]
